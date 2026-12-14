@@ -1,1 +1,1 @@
-Текст master и текст conflict-branch конфликт норм
+Текст из master для rebase
